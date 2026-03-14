@@ -8,7 +8,7 @@ A smart greenhouse monitoring and recommendation system powered by NASA Earth da
 
 ## Features
 
-- 🌍 Geographic region selection via interactive OpenStreetMap
+- 🌍 Geographic region selection via interactive OpenStreetMap with location search support from the search bar
 - 🛰️ NASA POWER API integration for real-time environmental monitoring
 - 🌱 Crop suitability analysis with visual scoring
 - 🧠 AI-powered temperature prediction with accuracy metrics
@@ -20,6 +20,7 @@ A smart greenhouse monitoring and recommendation system powered by NASA Earth da
 - 💬 LLM-powered assistant for greenhouse management Q&A
 - 📚 Retrieval-Augmented Generation (RAG) for context-aware responses
 - 🌿 AI-enhanced crop recommendations with explanations
+- 📧 Email notification system that sends alerts when actuators need to be activated and provides a detailed NASA-based environmental report of the selected area directly in the email body
 
 ## System Interface Screenshots
 
@@ -98,8 +99,8 @@ A smart greenhouse monitoring and recommendation system powered by NASA Earth da
 
 1. Clone this repository
 ```bash
-git clone https://github.com/codexcherry/ShadowFox.git
-cd ShadowFox/Advanced/GreenIntel
+git clone https://github.com/sadath1913/Green-Intelligence.git
+cd Green-Intelligence
 ```
 
 2. Install dependencies:
@@ -109,8 +110,8 @@ pip install -r requirements.txt
 
 3. Set up API access:
 ```bash
-export NASA_API_KEY=your_nasa_api_key
-export HG_FACE_API=your_huggingface_api_key
+NASA_API_KEY=your_nasa_api_key
+Gemeni_api_key=your_femeni_api_key
 ```
 
 4. Run the application:
@@ -124,30 +125,6 @@ streamlit run app/main.py
 
 5. Access the dashboard at `http://localhost:8501`
 
-## Project Structure
-
-```
-ShadowFox/Advanced/GreenIntel/
-├── app/ # Streamlit application files
-│   ├── main.py # Main dashboard interface
-│   ├── pages/ # Individual page components
-│   └── components/ # Reusable UI components
-├── data/ # Data storage and processing
-│   ├── assets/ # UI screenshots and images
-│   ├── environmental_logs.txt # Historical environmental data
-│   └── IoTProcessed_Data.csv # Processed sensor data
-├── models/ # ML models for prediction
-│   ├── temperature_predictor.py
-│   └── crop_recommender.py
-├── agents/ # AI agent system components
-│   ├── greenhouse_agent.py
-│   └── crop_advisor.py
-├── utils/ # Helper functions and utilities
-│   ├── llm_assistant.py # LLM integration
-│   ├── nasa_api.py # NASA data integration
-│   └── data_processor.py # Data processing utilities
-└── requirements.txt # Python dependencies
-```
 
 ## Supported Crops
 
@@ -167,18 +144,6 @@ ShadowFox/Advanced/GreenIntel/
 - **NASA API Integration**: Real-time data with 99.5% uptime
 - **AI Assistant Response Quality**: 94.1% user satisfaction rating
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## Acknowledgments
 
 - **NASA POWER API** for providing comprehensive environmental data
@@ -189,7 +154,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Developed by
 
-**CodexCherry** © 2025
+**sadathkhan** © 2025
 
 *Innovating agriculture through intelligent automation and data-driven insights*
 
@@ -197,8 +162,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-[![GitHub stars](https://img.shields.io/github/stars/codexcherry/ShadowFox?style=social)](https://github.com/codexcherry/ShadowFox)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/codexcherry/ShadowFox?style=social)](https://github.com/sadath1913/Green-Intelligence)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-red.svg)](https://streamlit.io/)
 
